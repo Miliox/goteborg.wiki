@@ -14,6 +14,9 @@ Address Space             | 16-bit  |
 16-bit Registers          | 16      |
 Frequency                 | 4.19MHz |
 
+
+***
+
 Instruction Type          | #   |    
 --------------------------|-----|
 Bit Shift/Check           | 258 |
@@ -25,6 +28,8 @@ Jump/Call                 | 29  |
 Control/Miscellaneous     | 6   |
 UNDEFINED                 | 11  |
 **Total Instruction Set** | **512** |
+
+***
 
 Registers | Purpose         | Size   |
 ----------|-----------------|--------|
@@ -44,7 +49,16 @@ SP        | Stack Pointer   | 16-bit |
 PC        | Program Counter | 16-bit |
 IE        | Interrupt Enable| 1-bit  |
 
+***
 
+Flags | Mnemonic   | Description
+------|------------|----------------------------
+Z     | Zero       | Comparison Check.
+N     | Negative   | Subtraction Flag.
+C     | Carry      | Byte Overflow/Underflow.
+H     | Half-Carry | Lower Nibble Overflow/Underflow.
+
+***
 
 ## References
 
